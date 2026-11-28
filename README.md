@@ -1,6 +1,6 @@
 <div align="center">
 
-### MaRuRu / developer
+### MaRuRu
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev" />
