@@ -2,12 +2,10 @@
 
 ### MaRuRu
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev" />
-</a>
-
-<br><br>
-
-![Статистика GitHub](https://vercel.app)
+<img src="https://jsdelivr.net" width="48" height="48" />
+&nbsp;&nbsp;
+<img src="https://jsdelivr.net" width="48" height="48" />
+&nbsp;&nbsp;
+<img src="https://jsdelivr.net" width="48" height="48" />
 
 </div>
