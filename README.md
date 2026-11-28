@@ -1,4 +1,13 @@
+<div align="center">
 
-![C#](https://shields.io)
-![Python](https://shields.io)
-![HTML5](https://shields.io)
+### MaRuRu / developer
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev" />
+</a>
+
+<br><br>
+
+![Статистика GitHub](https://vercel.app)
+
+</div>
